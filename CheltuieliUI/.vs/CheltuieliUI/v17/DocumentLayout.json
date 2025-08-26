@@ -1,0 +1,377 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|c:\\users\\mustafa\\source\\repos\\cheltuieliui\\cheltuieliui\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|solutionrelative:cheltuieliui\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|c:\\users\\mustafa\\source\\repos\\cheltuieliui\\cheltuieliui\\implementation\\backendservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|solutionrelative:cheltuieliui\\implementation\\backendservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|c:\\users\\mustafa\\source\\repos\\cheltuieliui\\cheltuieliui\\pages\\categorii\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|solutionrelative:cheltuieliui\\pages\\categorii\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|c:\\users\\mustafa\\source\\repos\\cheltuieliui\\cheltuieliui\\pages\\categorii\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|solutionrelative:cheltuieliui\\pages\\categorii\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|c:\\users\\mustafa\\source\\repos\\cheltuieliui\\cheltuieliui\\pages\\categorii\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|solutionrelative:cheltuieliui\\pages\\categorii\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|c:\\users\\mustafa\\source\\repos\\cheltuieliui\\cheltuieliui\\pages\\categorii\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|solutionrelative:cheltuieliui\\pages\\categorii\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|c:\\users\\mustafa\\source\\repos\\cheltuieliui\\cheltuieliui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|solutionrelative:cheltuieliui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|c:\\users\\mustafa\\source\\repos\\cheltuieliui\\cheltuieliui\\pages\\raportcategorie\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|solutionrelative:cheltuieliui\\pages\\raportcategorie\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|c:\\users\\mustafa\\source\\repos\\cheltuieliui\\cheltuieliui\\pages\\raportcategorie\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|solutionrelative:cheltuieliui\\pages\\raportcategorie\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|c:\\users\\mustafa\\source\\repos\\cheltuieliui\\cheltuieliui\\pages\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|solutionrelative:cheltuieliui\\pages\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|c:\\users\\mustafa\\source\\repos\\cheltuieliui\\cheltuieliui\\pages\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|solutionrelative:cheltuieliui\\pages\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|c:\\users\\mustafa\\source\\repos\\cheltuieliui\\cheltuieliui\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|solutionrelative:cheltuieliui\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|c:\\users\\mustafa\\source\\repos\\cheltuieliui\\cheltuieliui\\pages\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|solutionrelative:cheltuieliui\\pages\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|c:\\users\\mustafa\\source\\repos\\cheltuieliui\\cheltuieliui\\pages\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|solutionrelative:cheltuieliui\\pages\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|c:\\users\\mustafa\\source\\repos\\cheltuieliui\\cheltuieliui\\pages\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|solutionrelative:cheltuieliui\\pages\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|c:\\users\\mustafa\\source\\repos\\cheltuieliui\\cheltuieliui\\models\\cheltuielicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|solutionrelative:cheltuieliui\\models\\cheltuielicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|c:\\users\\mustafa\\source\\repos\\cheltuieliui\\cheltuieliui\\models\\cheltuiala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|solutionrelative:cheltuieliui\\models\\cheltuiala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|c:\\users\\mustafa\\source\\repos\\cheltuieliui\\cheltuieliui\\models\\categorie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|solutionrelative:cheltuieliui\\models\\categorie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|c:\\users\\mustafa\\source\\repos\\cheltuieliui\\cheltuieliui\\models\\raportcategorieresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|solutionrelative:cheltuieliui\\models\\raportcategorieresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|c:\\users\\mustafa\\source\\repos\\cheltuieliui\\cheltuieliui\\pages\\categorii\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|solutionrelative:cheltuieliui\\pages\\categorii\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|c:\\users\\mustafa\\source\\repos\\cheltuieliui\\cheltuieliui\\implementation\\cheltuialaresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|solutionrelative:cheltuieliui\\implementation\\cheltuialaresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|c:\\users\\mustafa\\source\\repos\\cheltuieliui\\cheltuieliui\\interfaces\\ibackendservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D46ADA1B-6310-4399-B0D6-5687B9F40C1B}|CheltuieliUI\\CheltuieliUI.csproj|solutionrelative:cheltuieliui\\interfaces\\ibackendservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BackendService.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Implementation\\BackendService.cs",
+              "RelativeDocumentMoniker": "CheltuieliUI\\Implementation\\BackendService.cs",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Implementation\\BackendService.cs",
+              "RelativeToolTip": "CheltuieliUI\\Implementation\\BackendService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T07:38:47.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Cheltuiala.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Models\\Cheltuiala.cs",
+              "RelativeDocumentMoniker": "CheltuieliUI\\Models\\Cheltuiala.cs",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Models\\Cheltuiala.cs",
+              "RelativeToolTip": "CheltuieliUI\\Models\\Cheltuiala.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T17:32:45.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CheltuialaResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Implementation\\CheltuialaResponse.cs",
+              "RelativeDocumentMoniker": "CheltuieliUI\\Implementation\\CheltuialaResponse.cs",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Implementation\\CheltuialaResponse.cs",
+              "RelativeToolTip": "CheltuieliUI\\Implementation\\CheltuialaResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T17:32:11.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Pages\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "CheltuieliUI\\Pages\\Delete.cshtml.cs",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Pages\\Delete.cshtml.cs",
+              "RelativeToolTip": "CheltuieliUI\\Pages\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T17:30:12.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Program.cs",
+              "RelativeDocumentMoniker": "CheltuieliUI\\Program.cs",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Program.cs",
+              "RelativeToolTip": "CheltuieliUI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T17:37:49.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Pages\\RaportCategorie\\Index.cshtml",
+              "RelativeDocumentMoniker": "CheltuieliUI\\Pages\\RaportCategorie\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Pages\\RaportCategorie\\Index.cshtml",
+              "RelativeToolTip": "CheltuieliUI\\Pages\\RaportCategorie\\Index.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T18:06:58.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Pages\\Categorii\\Delete.cshtml",
+              "RelativeDocumentMoniker": "CheltuieliUI\\Pages\\Categorii\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Pages\\Categorii\\Delete.cshtml",
+              "RelativeToolTip": "CheltuieliUI\\Pages\\Categorii\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T19:26:59.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "CheltuieliUI\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "CheltuieliUI\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T17:46:43.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Pages\\Categorii\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "CheltuieliUI\\Pages\\Categorii\\Delete.cshtml.cs",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Pages\\Categorii\\Delete.cshtml.cs",
+              "RelativeToolTip": "CheltuieliUI\\Pages\\Categorii\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T19:27:51.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Pages\\Categorii\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "CheltuieliUI\\Pages\\Categorii\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Pages\\Categorii\\Index.cshtml.cs",
+              "RelativeToolTip": "CheltuieliUI\\Pages\\Categorii\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T19:42:26.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Pages\\Categorii\\Index.cshtml",
+              "RelativeDocumentMoniker": "CheltuieliUI\\Pages\\Categorii\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Pages\\Categorii\\Index.cshtml",
+              "RelativeToolTip": "CheltuieliUI\\Pages\\Categorii\\Index.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T18:04:35.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "CheltuieliUI\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Pages\\Index.cshtml",
+              "RelativeToolTip": "CheltuieliUI\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAiwGUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T17:35:23.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Categorie.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Models\\Categorie.cs",
+              "RelativeDocumentMoniker": "CheltuieliUI\\Models\\Categorie.cs",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Models\\Categorie.cs",
+              "RelativeToolTip": "CheltuieliUI\\Models\\Categorie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T18:37:59.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CheltuieliContext.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Models\\CheltuieliContext.cs",
+              "RelativeDocumentMoniker": "CheltuieliUI\\Models\\CheltuieliContext.cs",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Models\\CheltuieliContext.cs",
+              "RelativeToolTip": "CheltuieliUI\\Models\\CheltuieliContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T18:40:38.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Pages\\Edit.cshtml",
+              "RelativeDocumentMoniker": "CheltuieliUI\\Pages\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Pages\\Edit.cshtml",
+              "RelativeToolTip": "CheltuieliUI\\Pages\\Edit.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAwwEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T18:59:08.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Pages\\RaportCategorie\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "CheltuieliUI\\Pages\\RaportCategorie\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Pages\\RaportCategorie\\Index.cshtml.cs",
+              "RelativeToolTip": "CheltuieliUI\\Pages\\RaportCategorie\\Index.cshtml.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAADwv2IAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T06:22:13.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Pages\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "CheltuieliUI\\Pages\\Edit.cshtml.cs",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Pages\\Edit.cshtml.cs",
+              "RelativeToolTip": "CheltuieliUI\\Pages\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T19:23:04.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Pages\\Create.cshtml",
+              "RelativeDocumentMoniker": "CheltuieliUI\\Pages\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Pages\\Create.cshtml",
+              "RelativeToolTip": "CheltuieliUI\\Pages\\Create.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAwwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T18:53:55.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Pages\\Delete.cshtml",
+              "RelativeDocumentMoniker": "CheltuieliUI\\Pages\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Pages\\Delete.cshtml",
+              "RelativeToolTip": "CheltuieliUI\\Pages\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T17:30:10.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RaportCategorieResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Models\\RaportCategorieResponse.cs",
+              "RelativeDocumentMoniker": "CheltuieliUI\\Models\\RaportCategorieResponse.cs",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Models\\RaportCategorieResponse.cs",
+              "RelativeToolTip": "CheltuieliUI\\Models\\RaportCategorieResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T18:09:59.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Pages\\Categorii\\Create.cshtml",
+              "RelativeDocumentMoniker": "CheltuieliUI\\Pages\\Categorii\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Pages\\Categorii\\Create.cshtml",
+              "RelativeToolTip": "CheltuieliUI\\Pages\\Categorii\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T18:05:47.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IBackendService.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Interfaces\\IBackendService.cs",
+              "RelativeDocumentMoniker": "CheltuieliUI\\Interfaces\\IBackendService.cs",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuieliUI\\CheltuieliUI\\Interfaces\\IBackendService.cs",
+              "RelativeToolTip": "CheltuieliUI\\Interfaces\\IBackendService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T07:06:44.511Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

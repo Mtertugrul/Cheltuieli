@@ -1,0 +1,72 @@
+﻿@page
+@model CheltuieliUI.Pages.CreateModel
+@{
+    ViewData["Title"] = "Adauga Cheltuiala Noua";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-4">➕ Adauga Cheltuiala Noua</h2>
+
+    <div class="card shadow-sm border">
+        <div class="card-body">
+
+            <form method="post">
+                <dl class="row mb-0">
+
+                    <dt class="col-sm-3">📝 Denumire</dt>
+                    <dd class="col-sm-9">
+                        <input asp-for="Denumire" class="form-control" placeholder="ex: Cumparaturi" />
+                        <span asp-validation-for="Denumire" class="text-danger"></span>
+                    </dd>
+
+                    <dt class="col-sm-3">💬 Descriere</dt>
+                    <dd class="col-sm-9">
+                        <input asp-for="Descriere" class="form-control" placeholder="optional" />
+                    </dd>
+
+                    <dt class="col-sm-3">💰 Suma</dt>
+                    <dd class="col-sm-9">
+                        <div class="input-group">
+                            <span class="input-group-text">💵</span>
+                            <select asp-for="Moneda" class="form-select" style="max-width:120px">
+                                <option value="RON">RON</option>
+                                <option value="EUR">EUR</option>
+                                <option value="USD">USD</option>
+                            </select>
+                            <input asp-for="Suma" type="number" step="0.01" class="form-control" />
+                        </div>
+                        <small class="text-muted">Valoarea va fi salvata in moneda selectata.</small>
+                        <span asp-validation-for="Suma" class="text-danger"></span>
+                    </dd>
+
+                    <dt class="col-sm-3">📅 Data</dt>
+                    <dd class="col-sm-9">
+                        <input asp-for="Data" type="date" class="form-control" />
+                        <span asp-validation-for="Data" class="text-danger"></span>
+                    </dd>
+
+                    <dt class="col-sm-3">🗂️ Categorie</dt>
+                    <dd class="col-sm-9">
+                        <div class="input-group">
+                            <span class="input-group-text">📁</span>
+                            <select asp-for="CategorieId" asp-items="Model.CategorieOptions" class="form-select">
+                                <option value="">-- Selecteaza Categorie --</option>
+                            </select>
+                        </div>
+                        <span asp-validation-for="CategorieId" class="text-danger"></span>
+                    </dd>
+                </dl>
+
+                <div class="mt-4">
+                    <button type="submit" class="btn btn-success me-2">💾 Salveaza</button>
+                    <a asp-page="/Index" class="btn btn-secondary">↩️ Anuleaza</a>
+                </div>
+            </form>
+
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

@@ -1,0 +1,233 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mustafa\\source\\repos\\CheltuileApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1B6E2B77-FC7E-4EEF-BF20-F0E47CFB9070}|CheltuileApi\\CheltuileApi.csproj|c:\\users\\mustafa\\source\\repos\\cheltuileapi\\cheltuileapi\\controllers\\raportcategoriecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B6E2B77-FC7E-4EEF-BF20-F0E47CFB9070}|CheltuileApi\\CheltuileApi.csproj|solutionrelative:cheltuileapi\\controllers\\raportcategoriecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B6E2B77-FC7E-4EEF-BF20-F0E47CFB9070}|CheltuileApi\\CheltuileApi.csproj|c:\\users\\mustafa\\source\\repos\\cheltuileapi\\cheltuileapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B6E2B77-FC7E-4EEF-BF20-F0E47CFB9070}|CheltuileApi\\CheltuileApi.csproj|solutionrelative:cheltuileapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B6E2B77-FC7E-4EEF-BF20-F0E47CFB9070}|CheltuileApi\\CheltuileApi.csproj|c:\\users\\mustafa\\source\\repos\\cheltuileapi\\cheltuileapi\\ibackendservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B6E2B77-FC7E-4EEF-BF20-F0E47CFB9070}|CheltuileApi\\CheltuileApi.csproj|solutionrelative:cheltuileapi\\ibackendservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B6E2B77-FC7E-4EEF-BF20-F0E47CFB9070}|CheltuileApi\\CheltuileApi.csproj|c:\\users\\mustafa\\source\\repos\\cheltuileapi\\cheltuileapi\\backendservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B6E2B77-FC7E-4EEF-BF20-F0E47CFB9070}|CheltuileApi\\CheltuileApi.csproj|solutionrelative:cheltuileapi\\backendservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B6E2B77-FC7E-4EEF-BF20-F0E47CFB9070}|CheltuileApi\\CheltuileApi.csproj|c:\\users\\mustafa\\source\\repos\\cheltuileapi\\cheltuileapi\\models\\updatecheltuialarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B6E2B77-FC7E-4EEF-BF20-F0E47CFB9070}|CheltuileApi\\CheltuileApi.csproj|solutionrelative:cheltuileapi\\models\\updatecheltuialarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B6E2B77-FC7E-4EEF-BF20-F0E47CFB9070}|CheltuileApi\\CheltuileApi.csproj|c:\\users\\mustafa\\source\\repos\\cheltuileapi\\cheltuileapi\\models\\insertcheltuialarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B6E2B77-FC7E-4EEF-BF20-F0E47CFB9070}|CheltuileApi\\CheltuileApi.csproj|solutionrelative:cheltuileapi\\models\\insertcheltuialarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B6E2B77-FC7E-4EEF-BF20-F0E47CFB9070}|CheltuileApi\\CheltuileApi.csproj|c:\\users\\mustafa\\source\\repos\\cheltuileapi\\cheltuileapi\\models\\cheltuialaresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B6E2B77-FC7E-4EEF-BF20-F0E47CFB9070}|CheltuileApi\\CheltuileApi.csproj|solutionrelative:cheltuileapi\\models\\cheltuialaresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B6E2B77-FC7E-4EEF-BF20-F0E47CFB9070}|CheltuileApi\\CheltuileApi.csproj|c:\\users\\mustafa\\source\\repos\\cheltuileapi\\cheltuileapi\\data\\cheltuiala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B6E2B77-FC7E-4EEF-BF20-F0E47CFB9070}|CheltuileApi\\CheltuileApi.csproj|solutionrelative:cheltuileapi\\data\\cheltuiala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B6E2B77-FC7E-4EEF-BF20-F0E47CFB9070}|CheltuileApi\\CheltuileApi.csproj|c:\\users\\mustafa\\source\\repos\\cheltuileapi\\cheltuileapi\\controllers\\raportcategorieresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B6E2B77-FC7E-4EEF-BF20-F0E47CFB9070}|CheltuileApi\\CheltuileApi.csproj|solutionrelative:cheltuileapi\\controllers\\raportcategorieresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B6E2B77-FC7E-4EEF-BF20-F0E47CFB9070}|CheltuileApi\\CheltuileApi.csproj|c:\\users\\mustafa\\source\\repos\\cheltuileapi\\cheltuileapi\\controllers\\cheltuilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B6E2B77-FC7E-4EEF-BF20-F0E47CFB9070}|CheltuileApi\\CheltuileApi.csproj|solutionrelative:cheltuileapi\\controllers\\cheltuilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B6E2B77-FC7E-4EEF-BF20-F0E47CFB9070}|CheltuileApi\\CheltuileApi.csproj|c:\\users\\mustafa\\source\\repos\\cheltuileapi\\cheltuileapi\\controllers\\cheltuialaresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B6E2B77-FC7E-4EEF-BF20-F0E47CFB9070}|CheltuileApi\\CheltuileApi.csproj|solutionrelative:cheltuileapi\\controllers\\cheltuialaresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B6E2B77-FC7E-4EEF-BF20-F0E47CFB9070}|CheltuileApi\\CheltuileApi.csproj|c:\\users\\mustafa\\source\\repos\\cheltuileapi\\cheltuileapi\\controllers\\categoriicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B6E2B77-FC7E-4EEF-BF20-F0E47CFB9070}|CheltuileApi\\CheltuileApi.csproj|solutionrelative:cheltuileapi\\controllers\\categoriicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B6E2B77-FC7E-4EEF-BF20-F0E47CFB9070}|CheltuileApi\\CheltuileApi.csproj|c:\\users\\mustafa\\source\\repos\\cheltuileapi\\cheltuileapi\\controllers\\categorie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B6E2B77-FC7E-4EEF-BF20-F0E47CFB9070}|CheltuileApi\\CheltuileApi.csproj|solutionrelative:cheltuileapi\\controllers\\categorie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IBackendService.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuileApi\\CheltuileApi\\IBackendService.cs",
+              "RelativeDocumentMoniker": "CheltuileApi\\IBackendService.cs",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuileApi\\CheltuileApi\\IBackendService.cs",
+              "RelativeToolTip": "CheltuileApi\\IBackendService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T07:38:29.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InsertCheltuialaRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuileApi\\CheltuileApi\\Models\\InsertCheltuialaRequest.cs",
+              "RelativeDocumentMoniker": "CheltuileApi\\Models\\InsertCheltuialaRequest.cs",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuileApi\\CheltuileApi\\Models\\InsertCheltuialaRequest.cs",
+              "RelativeToolTip": "CheltuileApi\\Models\\InsertCheltuialaRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T06:06:40.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CheltuialaResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuileApi\\CheltuileApi\\Models\\CheltuialaResponse.cs",
+              "RelativeDocumentMoniker": "CheltuileApi\\Models\\CheltuialaResponse.cs",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuileApi\\CheltuileApi\\Models\\CheltuialaResponse.cs",
+              "RelativeToolTip": "CheltuileApi\\Models\\CheltuialaResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T06:06:38.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CategoriiController.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuileApi\\CheltuileApi\\Controllers\\CategoriiController.cs",
+              "RelativeDocumentMoniker": "CheltuileApi\\Controllers\\CategoriiController.cs",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuileApi\\CheltuileApi\\Controllers\\CategoriiController.cs",
+              "RelativeToolTip": "CheltuileApi\\Controllers\\CategoriiController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAA3wA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T11:01:01.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Cheltuiala.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuileApi\\CheltuileApi\\Data\\Cheltuiala.cs",
+              "RelativeDocumentMoniker": "CheltuileApi\\Data\\Cheltuiala.cs",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuileApi\\CheltuileApi\\Data\\Cheltuiala.cs",
+              "RelativeToolTip": "CheltuileApi\\Data\\Cheltuiala.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:32:42.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RaportCategorieController.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuileApi\\CheltuileApi\\Controllers\\RaportCategorieController.cs",
+              "RelativeDocumentMoniker": "CheltuileApi\\Controllers\\RaportCategorieController.cs",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuileApi\\CheltuileApi\\Controllers\\RaportCategorieController.cs",
+              "RelativeToolTip": "CheltuileApi\\Controllers\\RaportCategorieController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAABAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T10:19:58.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuileApi\\CheltuileApi\\Program.cs",
+              "RelativeDocumentMoniker": "CheltuileApi\\Program.cs",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuileApi\\CheltuileApi\\Program.cs",
+              "RelativeToolTip": "CheltuileApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T07:45:54.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BackendService.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuileApi\\CheltuileApi\\BackendService.cs",
+              "RelativeDocumentMoniker": "CheltuileApi\\BackendService.cs",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuileApi\\CheltuileApi\\BackendService.cs",
+              "RelativeToolTip": "CheltuileApi\\BackendService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T07:38:28.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CheltuileController.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuileApi\\CheltuileApi\\Controllers\\CheltuileController.cs",
+              "RelativeDocumentMoniker": "CheltuileApi\\Controllers\\CheltuileController.cs",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuileApi\\CheltuileApi\\Controllers\\CheltuileController.cs",
+              "RelativeToolTip": "CheltuileApi\\Controllers\\CheltuileController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T07:31:01.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UpdateCheltuialaRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuileApi\\CheltuileApi\\Models\\UpdateCheltuialaRequest.cs",
+              "RelativeDocumentMoniker": "CheltuileApi\\Models\\UpdateCheltuialaRequest.cs",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuileApi\\CheltuileApi\\Models\\UpdateCheltuialaRequest.cs",
+              "RelativeToolTip": "CheltuileApi\\Models\\UpdateCheltuialaRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T08:42:21.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Categorie.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuileApi\\CheltuileApi\\Controllers\\Categorie.cs",
+              "RelativeDocumentMoniker": "CheltuileApi\\Controllers\\Categorie.cs",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuileApi\\CheltuileApi\\Controllers\\Categorie.cs",
+              "RelativeToolTip": "CheltuileApi\\Controllers\\Categorie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T06:06:12.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CheltuialaResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuileApi\\CheltuileApi\\Controllers\\CheltuialaResponse.cs",
+              "RelativeDocumentMoniker": "CheltuileApi\\Controllers\\CheltuialaResponse.cs",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuileApi\\CheltuileApi\\Controllers\\CheltuialaResponse.cs",
+              "RelativeToolTip": "CheltuileApi\\Controllers\\CheltuialaResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:38:23.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RaportCategorieResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\source\\repos\\CheltuileApi\\CheltuileApi\\Controllers\\RaportCategorieResponse.cs",
+              "RelativeDocumentMoniker": "CheltuileApi\\Controllers\\RaportCategorieResponse.cs",
+              "ToolTip": "C:\\Users\\Mustafa\\source\\repos\\CheltuileApi\\CheltuileApi\\Controllers\\RaportCategorieResponse.cs",
+              "RelativeToolTip": "CheltuileApi\\Controllers\\RaportCategorieResponse.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T10:02:48.835Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

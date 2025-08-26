@@ -1,0 +1,64 @@
+﻿@page
+@model CheltuieliUI.Pages.Categorii.IndexModel
+@{
+    ViewData["Title"] = "CATEGORII";
+    var total = Model.Categorii?.Count ?? 0;
+}
+
+<div class="d-flex align-items-center justify-content-between mt-3 mb-2">
+    <h2 class="m-0 text-primary fw-bold">📁 CATEGORII</h2>
+
+    <div class="d-flex align-items-center gap-2">
+        <span class="badge rounded-pill text-bg-secondary">🗃️ Total: @total</span>
+        <a asp-page="/Index" class="btn btn-outline-secondary">↩️ Anuleaza</a>
+        <a asp-page="Create" class="btn btn-success">➕ Categorie noua</a>
+    </div>
+</div>
+
+<p class="text-muted mb-3">Gestionare rapida a categoriilor de cheltuieli.</p>
+
+<div class="card shadow-sm">
+    <div class="card-body p-0">
+        <table class="table table-hover table-bordered align-middle mb-0">
+            <thead class="table-light">
+                <tr class="text-center">
+                    <th style="width:90px;">🆔 ID</th>
+                    <th class="text-start">🏷️ Denumire</th>
+                    <th style="width:160px;">⚙️ Actiuni</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (Model.Categorii != null && Model.Categorii.Any())
+                {
+                    foreach (var c in Model.Categorii)
+                    {
+                        <tr>
+                            <td class="text-center">@c.Id</td>
+                            <td class="text-start">@c.Denumire</td>
+                            <td class="text-center">
+                                <form method="post"
+                                      asp-page-handler="Sterge"
+                                      class="d-inline"
+                                      onsubmit="return confirm('Stergeti categoria si cheltuielile asociate?');">
+                                    <input type="hidden" name="id" value="@c.Id" />
+                                    <button type="submit" class="btn btn-danger btn-sm">🗑️ Sterge</button>
+                                </form>
+                            </td>
+                        </tr>
+                    }
+                }
+                else
+                {
+                    <tr>
+                        <td colspan="3" class="text-center text-muted py-4">📭 Nu exista categorii inregistrate.</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+@if (TempData["msg"] is string m && !string.IsNullOrWhiteSpace(m))
+{
+    <div class="alert alert-info mt-3 mb-0">@m</div>
+}

@@ -1,0 +1,6 @@
+@CheltuileApi_HostAddress = http://localhost:5062
+
+GET {{CheltuileApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

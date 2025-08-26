@@ -1,0 +1,13 @@
+namespace CheltuieliUI.Models
+{
+    public class Cheltuiala
+    {
+        public int Id { get; set; }
+        public string? Denumire { get; set; }
+        public string? Descriere { get; set; }
+        public decimal Suma { get; set; }
+        public DateTime? Data { get; set; }
+        public int CategorieId { get; set; }
+        public string? CategorieNume { get; set; }
+    }
+}
